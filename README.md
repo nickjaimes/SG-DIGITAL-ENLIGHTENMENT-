@@ -81,3 +81,26 @@ Part of the SG Global Initiative to uplift humanity through accessible technolog
 
 
 
+
+## Index
+
+The contents of this repository, in reading order:
+
+1. `✅ 01 — INTRODUCTION MODULE/`
+   - `01_Introduction/`
+2. `CONTRIBUTING.md`
+3. `REPO FILE STRUCTURE`
+4. `✅ 02 — SOFTWARE BASICS MODULE/`
+   - `02_Software_Basics/`
+5. `✅ 03 — PROGRAMMING STARTER MODULE/`
+   - `03_Programming_Starter/`
+6. `✅ 04 — INTERNET & CLOUD MODULE/`
+   - `04_Internet_and_Cloud/`
+7. `✅ 05 — CYBERSECURITY STARTER MODULE/`
+   - `05_Cybersecurity_Starter/`
+8. `✅ 06 — AI AWAKENING MODULE/`
+   - `06_AI_Awakening/`
+9. `✅ 07 — SG ECOSYSTEM BASICS MODULE/`
+   - `07_SG_Ecosystem_Basics/`
+10. `✅ 08 — HANDS-ON PRACTICE MODULE/`
+   - `08_HandsOn_Practice/`
